@@ -1,0 +1,7 @@
+photo-resizer/input/*
+photo-resizer/output/*
+pdf-resizer/input/*
+pdf-resizer/output/*
+photo-resizer/.DS_Store
+pdf-resizer/.DS_Store
+.DS_Store
