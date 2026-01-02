@@ -16,11 +16,7 @@ try:
     from pypdf import PdfWriter, PdfReader
     PYPDF_AVAILABLE = True
 except ImportError:
-    try:
-        from PyPDF2 import PdfWriter, PdfReader
-        PYPDF_AVAILABLE = True
-    except ImportError:
-        PYPDF_AVAILABLE = False
+    PYPDF_AVAILABLE = False
 
 try:
     from PIL import Image
@@ -207,7 +203,7 @@ def compress_pdf_basic(input_path, output_path, target_size_mb=1.0):
         bool: True if successful, False otherwise
     """
     if not PYPDF_AVAILABLE:
-        print("✗ Error: pypdf or PyPDF2 is not installed")
+        print("✗ Error: pypdf is not installed")
         print("  Please install it: pip install pypdf")
         return False
     
@@ -263,7 +259,7 @@ def compress_pdf_advanced(input_path, output_path, target_size_mb=1.0):
         bool: True if successful, False otherwise
     """
     if not PYPDF_AVAILABLE:
-        print("✗ Error: pypdf or PyPDF2 is not installed")
+        print("✗ Error: pypdf is not installed")
         print("  Please install it: pip install pypdf")
         return False
     

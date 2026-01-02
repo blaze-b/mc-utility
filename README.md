@@ -179,3 +179,99 @@ python pdf-resizer/pdf-resizer.py document.pdf compressed.pdf 0.5
 - Provides detailed output with file sizes
 - Supports custom target sizes (e.g., 0.5 MB for 500 KB)
 
+---
+
+## PDF Combiner
+
+Combines multiple PDF files into a single PDF document. Features both GUI and command-line interfaces.
+
+### Installation
+
+1. Install Python 3.6 or higher
+2. Install required dependencies:
+   ```bash
+   pip install pypdf
+   ```
+
+   Or if using a requirements file:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **For GUI mode (optional but recommended):**
+   - **macOS/Windows:** tkinter is usually included with Python
+   - **Linux:** Install with `sudo apt-get install python3-tk` (Debian/Ubuntu) or `sudo yum install python3-tk` (RHEL/CentOS)
+
+### Usage
+
+#### GUI Mode (Recommended)
+
+**On macOS/Linux:**
+```bash
+# Make the script executable (first time only)
+chmod +x pdf-combiner/run.sh
+
+# Launch GUI
+./pdf-combiner/run.sh
+```
+
+**On Windows:**
+```cmd
+pdf-combiner\run.bat
+```
+
+**Or directly with Python:**
+```bash
+python pdf-combiner/pdf_combiner.py
+```
+
+The GUI provides:
+- Drag-and-drop style file selection
+- Reorder PDFs with up/down buttons
+- Preview of selected files
+- Automatic file size and page count display
+- Option to open the combined PDF after creation
+
+#### Command-Line Mode
+
+**On macOS/Linux:**
+```bash
+./pdf-combiner/run.sh output.pdf input1.pdf input2.pdf input3.pdf
+```
+
+**On Windows:**
+```cmd
+pdf-combiner\run.bat output.pdf input1.pdf input2.pdf input3.pdf
+```
+
+**Or directly with Python:**
+```bash
+python pdf-combiner/pdf_combiner.py output.pdf input1.pdf input2.pdf input3.pdf
+```
+
+### Examples
+
+```bash
+# GUI mode (recommended)
+./pdf-combiner/run.sh
+# or
+python pdf-combiner/pdf_combiner.py
+
+# CLI mode - combine multiple PDFs
+./pdf-combiner/run.sh combined.pdf file1.pdf file2.pdf file3.pdf
+
+# CLI mode - combine two PDFs
+python pdf-combiner/pdf_combiner.py merged.pdf document1.pdf document2.pdf
+```
+
+### Features
+
+- **Dual interface:** GUI for easy use, CLI for automation
+- **Reorder files:** Change the order of PDFs before combining
+- **File management:** Add, remove, and reorder PDF files easily
+- **Status updates:** Real-time feedback during combination
+- **Auto-open option:** Optionally open the combined PDF after creation
+- **Error handling:** Clear error messages for missing or invalid files
+- **Page counting:** Shows total pages in the combined PDF
+- **File size display:** Shows output file size after combination
+
